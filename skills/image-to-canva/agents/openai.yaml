@@ -1,0 +1,8 @@
+interface:
+  display_name: "图生CANVA"
+  short_description: "把参考图复刻成可编辑 Canva 设计稿"
+  brand_color: "#F4A38A"
+  default_prompt: "Use $image-to-canva to recreate this reference image as a Canva design."
+
+policy:
+  allow_implicit_invocation: true

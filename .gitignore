@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+.env
+.env.*
+*token*
+*secret*
+*credential*
+*cookie*
